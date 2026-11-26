@@ -21,15 +21,15 @@
 <meta property="og:image:alt" content="Sent: a message for you">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
-<meta name="sent-version" content="4.9">
+<meta name="sent-version" content="4.8">
 <style>
-@font-face{font-family:Newsreader;font-style:normal;font-weight:400;font-display:swap;src:url(newsreader-latin-400-normal.woff2?v=4.7) format("woff2")}
-@font-face{font-family:Newsreader;font-style:italic;font-weight:400;font-display:swap;src:url(newsreader-latin-400-italic.woff2?v=4.7) format("woff2")}
-@font-face{font-family:Newsreader;font-style:normal;font-weight:600;font-display:swap;src:url(newsreader-latin-600-normal.woff2?v=4.7) format("woff2")}
-@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(inter-latin-400-normal.woff2?v=4.7) format("woff2")}
-@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(inter-latin-500-normal.woff2?v=4.7) format("woff2")}
-@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(inter-latin-600-normal.woff2?v=4.7) format("woff2")}
-@font-face{font-family:Caveat;font-style:normal;font-weight:500;font-display:swap;src:url(caveat-latin-500-normal.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Newsreader;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/newsreader-latin-400-normal.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/newsreader-latin-400-italic.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Newsreader;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/newsreader-latin-600-normal.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2?v=4.7) format("woff2")}
+@font-face{font-family:Caveat;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/caveat-latin-500-normal.woff2?v=4.7) format("woff2")}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;background:#f3f2ef;color:#1d1d1b}
@@ -492,24 +492,6 @@ button.act{font:inherit;font-weight:600;font-size:16px;cursor:pointer;width:100%
 .ts-map{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px}
 .ts-help a{display:inline-block;margin-top:8px;color:var(--accent);font-weight:600;text-decoration:none}
 .st-starlight .ts-in{background:#121a30}
-/* ---------- v4.9: cover art ---------- */
-.art{display:block;width:100%;max-width:210px;height:auto;margin:0 0 22px -6px;overflow:visible}
-.art .k,.art .m{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.art .k{stroke:var(--accent);stroke-width:2.6}
-.art .m{stroke:var(--muted);stroke-width:1.8;opacity:.75}
-.art .f{fill:var(--accent);opacity:.14}
-.art .g{fill:var(--line)}
-.art .d{fill:var(--accent)}
-.tract .inv .art{--accent:var(--bg);--muted:var(--bg);--line:rgba(255,255,255,.2)}
-.st-starlight .art .f{opacity:.2}
-.st-centered .art,.st-illuminated .art{margin-left:auto;margin-right:auto}
-.st-editorial .art{max-width:180px}
-.st-poster .art{max-width:230px}
-@media (max-height:700px){ .art{max-width:150px;margin-bottom:14px} }
-@media (max-height:580px){ .art{display:none} }
-.tcard{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:12px;align-items:center}
-.tcard .art{width:64px;margin:0;--accent:#a4542f;--muted:#8a867c;--line:#ece6da}
-.tcard.on .art{--line:#e4dacb}
 </style>
 </head>
 <body>
@@ -602,7 +584,7 @@ button.act{font:inherit;font-weight:600;font-size:16px;cursor:pointer;width:100%
       <button class="replay" id="replay">Replay animation</button>
     </aside>
     <footer class="credit">
-      <p><b>Sent</b> is an evangelism ministry of <span class="churchName">Keyport Bible Church</span> in <span class="churchPlace">Keyport, WA</span>. Every tract is written and approved by the church. <a href="#" id="guideLink" style="color:inherit">Follow-up guide</a> · <a href="#" id="tourLink" style="color:inherit">How Sent works</a> · <a href="#" id="a2hsLink" style="color:inherit">Add Sent to your home screen</a>. <span style="opacity:.7">Version 4.9</span></p>
+      <p><b>Sent</b> is an evangelism ministry of <span class="churchName">Keyport Bible Church</span> in <span class="churchPlace">Keyport, WA</span>. Every tract is written and approved by the church. <a href="#" id="guideLink" style="color:inherit">Follow-up guide</a> · <a href="#" id="tourLink" style="color:inherit">How Sent works</a> · <a href="#" id="a2hsLink" style="color:inherit">Add Sent to your home screen</a>. <span style="opacity:.7">Version 4.8</span></p>
       <p>Privacy: Sent has no accounts, tracking, or analytics, and loads nothing from other companies. Each tract lives only inside its own link. Your details are saved on this device only.</p>
     </footer>
   </main>
@@ -759,7 +741,7 @@ const ORDER = [];    // ids in library order
     const id=s(t&&t.id,40).toLowerCase();
     if(!/^[a-z0-9][a-z0-9-]{1,39}$/.test(id) || LIB[id]) return;
     const r=t.response||{};
-    LIB[id]={id, art:s(t.art,30), topic:(t.topic==="Holidays"?"Seasons":s(t.topic,40))||"The Gospel", months:(Array.isArray(t.months)?t.months:[]).filter(m=>m>=1&&m<=12), title:s(t.title,120), subtitle:s(t.subtitle,300),
+    LIB[id]={id, topic:(t.topic==="Holidays"?"Seasons":s(t.topic,40))||"The Gospel", months:(Array.isArray(t.months)?t.months:[]).filter(m=>m>=1&&m<=12), title:s(t.title,120), subtitle:s(t.subtitle,300),
       pages:(Array.isArray(t.pages)?t.pages:[]).slice(0,20).map(p=>({h:s(p.heading,120),b:s(p.message),ref:s(p.ref,60),v:s(p.verse,1200)})),
       resp:{h:s(r.heading,120),b:s(r.message),ref:s(r.ref,60),v:s(r.verse,1200),pr:s(r.prayer,800)}};
     ORDER.push(id);
@@ -862,7 +844,7 @@ function readLabel(d,cap){
 }
 function compose(st){
   const t=LIB[st.tpl]||LIB[ORDER[0]];
-  return {id:t.id, art:t.art, title:t.title, subtitle:t.subtitle, pages:t.pages, resp:t.resp, from:st.from||{}, theme:st.theme, style:st.style, motion:st.motion};
+  return {title:t.title, subtitle:t.subtitle, pages:t.pages, resp:t.resp, from:st.from||{}, theme:st.theme, style:st.style, motion:st.motion};
 }
 
 /* ===== render a tract ===== */
@@ -921,40 +903,6 @@ function openFinder(t,from){
   t.appendChild(sh); x.focus();
 }
 function linkBtn(cls,label,href){ const a=el("a","act"+(cls?" "+cls:""),label); a.href=href; a.target="_blank"; a.rel="noopener"; return a; }
-/* ===== cover art: simple line illustrations, drawn in each tract's own colors =====
-   Classes: k = accent line, m = soft line, f = soft glow, g = ground fill, d = solid accent.
-   A tract in library.js can pick one with  "art": "lighthouse"  (any name below). */
-const COVER_ART = {
-  sunrise:'<circle class="f" cx="120" cy="104" r="62"/><path class="k" d="M84 104a36 36 0 0 1 72 0M80 81l-12-7M97 64l-7-12M120 58V44M143 64l7-12M160 81l12-7M30 104h180"/><path class="m" d="M60 118h120M90 130h60"/>',
-  hills:'<circle class="f" cx="150" cy="70" r="40"/><circle class="k" cx="150" cy="70" r="22"/><path class="g" d="M20 126c30-30 60-36 100-14s70 12 100-10v24H20z"/><path class="k" d="M20 126c30-30 60-36 100-14s70 12 100-10"/><path class="m" d="M20 126h200M64 50q5-5 10 0q5-5 10 0M90 36q4-4 8 0q4-4 8 0"/>',
-  lamp:'<circle class="f" cx="120" cy="60" r="42"/><path class="d" d="M120 40c8 10 9 18 0 26c-9-8-8-16 0-26z"/><path class="k" d="M120 68v20M80 88c0 16 18 26 40 26s40-10 40-26zM160 92c12 0 14 14 2 16M104 114l-6 12h44l-6-12"/><path class="m" d="M120 12v8M84 26l6 6M156 26l-6 6M70 58h8M162 58h8"/>',
-  book:'<circle class="f" cx="120" cy="74" r="52"/><path class="k" d="M120 50c-18-10-44-12-64-8v66c20-4 46-2 64 8c18-10 44-12 64-8V42c-20-4-46-2-64 8zM120 50v66M120 14v14M113 21h14"/><path class="m" d="M68 60c14-2 28 0 40 4M68 74c14-2 28 0 40 4M68 88c14-2 28 0 40 4M132 64c12-4 26-6 40-4M132 78c12-4 26-6 40-4M132 92c12-4 26-6 40-4"/>',
-  path:'<circle class="f" cx="120" cy="50" r="32"/><circle class="k" cx="120" cy="50" r="14"/><path class="m" d="M20 72h200M40 110l4-8 4 8M196 104l4-8 4 8M30 130l4-8 4 8"/><path class="k" d="M64 142C80 118 128 112 108 94S114 76 117 72M176 142C164 118 152 108 136 94S124 76 123 72"/>',
-  anchor:'<circle class="f" cx="120" cy="76" r="54"/><circle class="k" cx="120" cy="30" r="8"/><path class="k" d="M120 38v86M100 54h40M80 98c4 16 20 26 40 26s36-10 40-26M72 104l8-8 7 10M168 104l-8-8-7 10"/><path class="m" d="M30 140q10-6 20 0t20 0M170 140q10-6 20 0t20 0"/>',
-  clouds:'<circle class="f" cx="152" cy="56" r="38"/><path class="k" d="M130 54a24 24 0 0 1 46 4M154 22v-9M178 32l6-6M188 56h9"/><path class="g" d="M66 96h92a18 18 0 0 0 0-36a26 26 0 0 0-48-10a20 20 0 0 0-38 26a10 10 0 0 0-6 20z"/><path class="k" d="M66 96h92a18 18 0 0 0 0-36a26 26 0 0 0-48-10a20 20 0 0 0-38 26a10 10 0 0 0-6 20z"/><path class="m" d="M84 108l-4 10M104 108l-4 10M124 108l-4 10M144 108l-4 10M94 124l-4 10M114 124l-4 10M134 124l-4 10"/>',
-  water:'<circle class="f" cx="160" cy="46" r="30"/><circle class="k" cx="160" cy="46" r="14"/><circle class="d" cx="70" cy="28" r="2"/><circle class="d" cx="102" cy="44" r="1.6"/><circle class="d" cx="206" cy="22" r="1.6"/><path class="k" d="M24 92h192M56 92c-2-20 0-34 6-46M66 92c0-14 4-24 10-30M48 92c-4-12-4-20 0-28"/><path class="m" d="M146 104h28M151 114h18M156 124h8M36 110h40M60 124h30M182 132h22"/>',
-  lighthouse:'<path class="f" d="M132 40l90-24v44zM108 40L18 16v44z"/><path class="k" d="M110 120l4-72h12l4 72zM110 48h20M112 48V36h16v12M110 36l10-10 10 10M84 120c10-8 26-8 36-2s28-6 40 2"/><circle class="d" cx="120" cy="42" r="4"/><path class="m" d="M113 72h14M112 96h16M28 132q10-6 20 0t20 0t20 0M152 132q10-6 20 0t20 0t20 0"/>',
-  door:'<path class="f" d="M96 116l-52 26h152l-52-26zM96 36h48v80H96z"/><path class="k" d="M96 116V36h48v80M96 36l-22 10v78l22-8"/><circle class="d" cx="80" cy="84" r="2.5"/><path class="m" d="M30 116h180M120 20v8M152 26l-5 6M88 26l5 6"/>',
-  stars:'<path class="m" d="M50 40l34-12 28 20 38-18 36 14"/><circle class="d" cx="50" cy="40" r="3"/><circle class="d" cx="84" cy="28" r="3"/><circle class="d" cx="112" cy="48" r="3"/><circle class="d" cx="186" cy="44" r="3"/><path class="d" d="M150 16l3 11 11 3-11 3-3 11-3-11-11-3 11-3z"/><circle class="d" cx="70" cy="74" r="1.6"/><circle class="d" cx="204" cy="78" r="1.6"/><circle class="d" cx="134" cy="84" r="1.6"/><circle class="d" cx="30" cy="70" r="1.4"/><path class="g" d="M20 130c30-20 60-24 90-10s60 0 110-16v26z"/><path class="k" d="M20 130c30-20 60-24 90-10s60 0 110-16"/>',
-  compass:'<circle class="f" cx="120" cy="76" r="58"/><circle class="k" cx="120" cy="76" r="44"/><path class="m" d="M120 38v8M120 106v8M82 76h8M150 76h8"/><path class="d" d="M120 46l9 30h-18z"/><path class="k" d="M111 76l9 30 9-30"/><circle class="k" cx="120" cy="76" r="3"/>',
-  peaks:'<circle class="f" cx="120" cy="70" r="48"/><circle class="k" cx="120" cy="70" r="18"/><path class="k" d="M120 38V26M94 48l-7-7M146 48l7-7"/><path class="g" d="M20 130l56-60 28 28 26-24 50 56h40l-30-34z"/><path class="k" d="M20 130l56-60 28 28 26-24 50 56M170 118l20-22 30 34"/><path class="m" d="M20 130h200"/>',
-  seedling:'<circle class="f" cx="120" cy="72" r="52"/><path class="k" d="M60 116h120M120 116V66M120 86c-4-18-20-26-36-24c2 16 16 26 36 24zM120 74c4-18 20-26 36-24c-2 16-16 26-36 24zM178 28v12M172 34h12M62 40v8M58 44h8"/><path class="m" d="M80 128h80"/>',
-  cross:'<circle class="f" cx="120" cy="62" r="56"/><path class="g" d="M30 132c30-26 150-26 180 0z"/><path class="k" d="M30 132c30-26 150-26 180 0M120 112V30M100 52h40"/><path class="m" d="M58 38l14 8M182 38l-14 8M120 8v10"/>',
-  tomb:'<circle class="f" cx="60" cy="40" r="24"/><circle class="k" cx="60" cy="40" r="10"/><path class="g" d="M40 124c0-50 30-76 80-76s80 26 80 76z"/><path class="k" d="M40 124c0-50 30-76 80-76s80 26 80 76"/><path class="f" d="M100 124v-24a20 20 0 0 1 40 0v24z"/><path class="k" d="M100 124v-24a20 20 0 0 1 40 0v24"/><circle class="g" cx="176" cy="110" r="14"/><circle class="k" cx="176" cy="110" r="14"/><path class="m" d="M20 124h200M60 18v-6M38 40h-6M44 24l-4-4"/>',
-  home:'<circle class="f" cx="120" cy="84" r="52"/><path class="k" d="M84 120V80l36-28 36 28v40M74 88l46-38 46 38M142 64V52h8v18M112 120V96h16v24"/><path class="f" d="M112 96h16v24h-16z"/><rect class="d" x="92" y="88" width="12" height="12" rx="1.5"/><rect class="d" x="136" y="88" width="12" height="12" rx="1.5"/><path class="m" d="M146 44c-6-6 6-10 0-16M30 120h180M112 120c-10 8-30 14-50 22M128 120c10 8 30 14 50 22"/>',
-  wheat:'<circle class="f" cx="120" cy="70" r="52"/><path class="k" d="M120 124V42M120 124c-6-30-16-54-30-70M120 124c6-30 16-54 30-70M110 102h20M120 54c-8-4-10-10-8-14c6 2 8 8 8 14zM120 54c8-4 10-10 8-14c-6 2-8 8-8 14zM120 68c-8-4-10-10-8-14c6 2 8 8 8 14zM120 68c8-4 10-10 8-14c-6 2-8 8-8 14z"/><path class="d" d="M120 42c-3-6 0-12 0-12s3 6 0 12zM90 54c-6-2-10-8-8-14c6 2 10 8 8 14zM150 54c6-2 10-8 8-14c-6 2-10 8-8 14z"/><path class="m" d="M60 126h120"/>',
-  star:'<circle class="f" cx="120" cy="32" r="28"/><path class="d" d="M120 12l4 15 15 5-15 5-4 15-4-15-15-5 15-5z"/><path class="m" d="M120 54v18M30 126h180"/><circle class="d" cx="60" cy="30" r="1.6"/><circle class="d" cx="186" cy="22" r="1.6"/><circle class="d" cx="200" cy="56" r="1.4"/><circle class="d" cx="42" cy="62" r="1.4"/><path class="f" d="M100 126v-22h40v22z"/><path class="k" d="M76 126V94l44-24 44 24v32M64 100l56-32 56 32M100 126v-22h40v22M110 120l4 6h12l4-6z"/>'
-};
-const COVER_ART_FOR = {"one-minute":"sunrise","good-news":"hills","who-is-jesus":"lamp","whole-story":"book","new-start":"path",
-  hope:"anchor",grief:"clouds",anxiety:"water",lonely:"lighthouse",guilt:"door","is-god-real":"stars",purpose:"compass",
-  "after-death":"peaks","new-year":"seedling","good-friday":"cross",easter:"tomb","fathers-day":"home",thanksgiving:"wheat",christmas:"star"};
-function artSvg(t){
-  const key = (t && COVER_ART[t.art]) ? t.art : (COVER_ART_FOR[t && t.id] || "sunrise");
-  const s=document.createElementNS("http://www.w3.org/2000/svg","svg");
-  s.setAttribute("viewBox","0 0 240 150"); s.setAttribute("class","art art-"+key); s.setAttribute("aria-hidden","true"); s.setAttribute("focusable","false");
-  s.innerHTML=COVER_ART[key];
-  return s;
-}
 function renderTract(root, d, opts){
   opts=opts||{};
   const th=THEMES[d.theme]||THEMES.dawn;
@@ -976,7 +924,6 @@ function renderTract(root, d, opts){
   // cover
   const cv=el("section","pg cover");
   const kind = style==="letter" ? "letter" : "message";
-  cv.appendChild(artSvg(d));
   cv.appendChild(el("div","eyebrow", from.n ? "A "+kind+" from "+from.n : "A "+kind+" for you"));
   cv.appendChild(el("h1",null,d.title));
   if(d.subtitle) cv.appendChild(el("p","sub",d.subtitle));
@@ -1169,13 +1116,11 @@ function renderList(){
   ids.forEach(id=>{
     const t=LIB[id];
     const b=el("button","tcard"+(id===state.tpl?" on":""));
-    const tx=el("div");
-    if(inSeason(id)) tx.appendChild(el("em","season","In season"));
-    tx.appendChild(el("b",null,t.title));
-    tx.appendChild(el("span",null,t.subtitle));
+    if(inSeason(id)) b.appendChild(el("em","season","In season"));
+    b.appendChild(el("b",null,t.title));
+    b.appendChild(el("span",null,t.subtitle));
     const n=t.pages.length;
-    b.appendChild(tx); b.appendChild(artSvg(t));
-    tx.appendChild(el("small",null,t.topic+" · "+n+" page"+(n===1?"":"s")+" · "+readLabel(t)));
+    b.appendChild(el("small",null,t.topic+" · "+n+" page"+(n===1?"":"s")+" · "+readLabel(t)));
     b.onclick=()=>{ state.tpl=id; renderList(); changed(true); toast(t.title); };
     box.appendChild(b);
   });
