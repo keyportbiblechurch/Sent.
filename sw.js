@@ -1,5 +1,5 @@
-const CORE='eote-core-v3',MEDIA='eote-media-v1';
-const FILES=['./','index.html','data.json','verses.json','base.json','photos.json','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png',
+const CORE='eote-core-v46',MEDIA='eote-media-v1';
+const FILES=['./','index.html','data.json','verses.json','base.json','photos.json','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png','favicon.svg','favicon-32.png','eras.json','thumb.png','shapes.json','dict.json',
  'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CORE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CORE&&k!==MEDIA).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
